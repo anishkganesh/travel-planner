@@ -50,8 +50,8 @@ The active Express server serves the static pages in `client/src/pages/`. The re
 Prerequisites: Node.js/npm and a reachable PostgreSQL instance with the required data.
 
 ```bash
-git clone https://github.com/anishkganesh/travel..git
-cd travel./server
+git clone https://github.com/anishkganesh/travel-planner.git
+cd travel-planner/server
 npm ci
 ```
 
