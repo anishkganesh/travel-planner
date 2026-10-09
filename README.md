@@ -1,4 +1,4 @@
-# travel.
+# travel-planner
 
 A road-trip exploration prototype that combines city, route, and attraction data with a PostgreSQL-backed API and browser pages.
 
