@@ -1,0 +1,5 @@
+node_modules/
+coverage/
+.DS_Store
+# Holds your database password; copy server/config.example.json
+server/config.json

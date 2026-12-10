@@ -1,0 +1,9 @@
+{
+  "rds_host": "your-postgres-host",
+  "rds_port": "5432",
+  "rds_user": "your-postgres-user",
+  "rds_password": "your-postgres-password",
+  "rds_db": "your-database",
+  "server_host": "localhost",
+  "server_port": "8080"
+}

@@ -1,16 +1,9 @@
 import psycopg2
 import json
 
-# Database connection details
-config = {
-    "rds_host": "database-2.cy8cgnqxcxev.us-east-1.rds.amazonaws.com",
-    "rds_port": "5432",
-    "rds_user": "postgres",
-    "rds_password": "deNucR+M7j2F",
-    "rds_db": "database-2",
-    "server_host": "localhost",
-    "server_port": "8080"
-}
+# Database connection details live in server/config.json (copy server/config.example.json)
+with open("server/config.json") as f:
+    config = json.load(f)
 
 def test_db_connection(config):
     try:
